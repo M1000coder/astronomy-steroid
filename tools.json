@@ -1,0 +1,174 @@
+[
+  {
+    "name": "Telescope magnification",
+    "unit": "x",
+    "fields": [
+      {
+        "label": "Focal length (mm)",
+        "default": 750.0
+      },
+      {
+        "label": "Eyepiece (mm)",
+        "default": 10.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Max useful magnification",
+    "unit": "x",
+    "fields": [
+      {
+        "label": "Aperture (mm)",
+        "default": 150.0
+      }
+    ],
+    "expr": "a*2"
+  },
+  {
+    "name": "Focal ratio",
+    "unit": "f/",
+    "fields": [
+      {
+        "label": "Focal length (mm)",
+        "default": 750.0
+      },
+      {
+        "label": "Aperture (mm)",
+        "default": 150.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Light gathering vs eye",
+    "unit": "x",
+    "fields": [
+      {
+        "label": "Aperture (mm)",
+        "default": 150.0
+      },
+      {
+        "label": "Pupil (mm)",
+        "default": 7.0
+      }
+    ],
+    "expr": "(a/b)**2"
+  },
+  {
+    "name": "Exposure 500 rule",
+    "unit": "seconds",
+    "fields": [
+      {
+        "label": "Focal length (mm)",
+        "default": 24.0
+      },
+      {
+        "label": "Crop factor",
+        "default": 1.5
+      }
+    ],
+    "expr": "500/(a*b)"
+  },
+  {
+    "name": "Moon illumination approx",
+    "unit": "%",
+    "fields": [
+      {
+        "label": "Days since new moon",
+        "default": 7.4
+      }
+    ],
+    "expr": "50*(1-cos(2*pi*a/29.53))"
+  },
+  {
+    "name": "Star trail length",
+    "unit": "pixels",
+    "fields": [
+      {
+        "label": "Exposure (s)",
+        "default": 20.0
+      },
+      {
+        "label": "Focal (mm)",
+        "default": 50.0
+      },
+      {
+        "label": "Pixel size factor",
+        "default": 0.004
+      }
+    ],
+    "expr": "a*b*c*15"
+  },
+  {
+    "name": "Angular size Moon",
+    "unit": "arcminutes",
+    "fields": [
+      {
+        "label": "Diameter (km)",
+        "default": 3474.0
+      },
+      {
+        "label": "Distance (km)",
+        "default": 384400.0
+      }
+    ],
+    "expr": "a/b*3438"
+  },
+  {
+    "name": "Planet opposition wait",
+    "unit": "days",
+    "fields": [
+      {
+        "label": "Orbital period (days)",
+        "default": 687.0
+      }
+    ],
+    "expr": "1/(1/365.25-1/a)"
+  },
+  {
+    "name": "Dew heater power",
+    "unit": "W",
+    "fields": [
+      {
+        "label": "Aperture (cm)",
+        "default": 15.0
+      },
+      {
+        "label": "W per cm",
+        "default": 0.6
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Dark sky drive value",
+    "unit": "\u20ac/trip",
+    "fields": [
+      {
+        "label": "Distance (km)",
+        "default": 80.0
+      },
+      {
+        "label": "Fuel cost (\u20ac/km)",
+        "default": 0.14
+      }
+    ],
+    "expr": "a*b*2"
+  },
+  {
+    "name": "Image scale",
+    "unit": "arcsec/pixel",
+    "fields": [
+      {
+        "label": "Pixel size (\u00b5m)",
+        "default": 3.76
+      },
+      {
+        "label": "Focal length (mm)",
+        "default": 750.0
+      }
+    ],
+    "expr": "206.265*a/b"
+  }
+]
